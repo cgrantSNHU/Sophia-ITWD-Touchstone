@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF8ED;
+    color: #292522;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #4A3025;
+    color: #FFF8ED;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    max-width: 120px;
+    height: auto;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+h1 {
+    margin: 10px 0;
+}
+
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: #FFF8ED;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #D9A441;
+}
+
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #4A3025;
+    border-bottom: 2px solid #D9A441;
+    padding-bottom: 8px;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+picture {
+    display: block;
+}
+
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figcaption {
+    font-style: italic;
+    margin-top: 8px;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+
+form {
+    max-width: 600px;
+}
+
+fieldset {
+    border: 1px solid #D9A441;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #4A3025;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font: inherit;
+}
+
+button {
+    background-color: #4A3025;
+    color: #FFF8ED;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #D9A441;
+    color: #292522;
+}
+
+
+footer {
+    background-color: #4A3025;
+    color: #FFF8ED;
+    text-align: center;
+    padding: 20px;
+}
+
+
+@media (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    main {
+        padding: 40px;
+    }
+}
