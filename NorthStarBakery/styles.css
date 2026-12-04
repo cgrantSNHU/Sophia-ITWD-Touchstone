@@ -143,6 +143,10 @@ footer {
     padding: 20px;
 }
 
+.error-message {
+    color: red;
+    display: block;
+}
 
 @media (min-width: 768px) {
     nav ul {
